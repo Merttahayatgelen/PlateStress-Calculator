@@ -65,6 +65,7 @@ $$w_{\max} = \alpha \frac{q_0 a^4}{D}, \qquad M_{\max} = \beta q_0 a^2$$
 ---
 
 ## Sample Output
+<img width="1719" height="704" alt="untitled" src="https://github.com/user-attachments/assets/215ae3ed-7001-4c1b-b8f6-6e5e38a612dd" />
 
 Running `plate_stress_navier.m` prints the key engineering outputs to the MATLAB Command Window and saves the visual summary below:
 
