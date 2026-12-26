@@ -1,4 +1,4 @@
-[gemini-code-1798281919962 (1).txt](https://github.com/user-attachments/files/36862898/gemini-code-1798281919962.1.txt)
+
 # PlateStress-Calculator
 
 Analytical deflection and stress calculator for rectangular thin plates using **Kirchhoff–Love plate theory** and the **Navier double sine series solution**, implemented in MATLAB.
@@ -68,7 +68,6 @@ $$w_{\max} = \alpha \frac{q_0 a^4}{D}, \qquad M_{\max} = \beta q_0 a^2$$
 
 Running `plate_stress_navier.m` prints the key engineering outputs to the MATLAB Command Window and saves the visual summary below:
 
-![Plate Analysis Results](results/plate_analysis_results.png)
 
 ### Example Run Summary (Default Case)
 | Output Parameter | Value | Unit |
@@ -91,7 +90,7 @@ Open MATLAB and navigate to the project directory.
 
 Edit the input parameters at the top of plate_stress_navier.m if needed.
 
-Run the script:[Uploading gemini-code-179plate_stress_navier8281919962 (1).txt…]()
+Run the script:
 
 
 References
