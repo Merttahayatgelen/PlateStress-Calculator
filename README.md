@@ -80,3 +80,10 @@ Running `plate_stress_navier.m` prints the key engineering outputs to the MATLAB
 | Thin-Plate Check ($h / \min(a,b) \le 0.1$) | `0.010` (Pass) | $-$ |
 | Small-Deflection Check ($w_{\max} < h/2$) | `2.11 mm < 5.00 mm` (Pass) | $-$ |
 
+---
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Merttahayatgelen/PlateStress-Calculator.git](https://github.com/Merttahayatgelen/PlateStress-Calculator.git)
