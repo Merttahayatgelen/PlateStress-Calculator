@@ -1,0 +1,2 @@
+## Why This Project?
+In structural design, it is easy to treat FEA software as a black box and accept colorful stress plots without questioning the mesh or boundary conditions. This script serves as a fast analytical baseline for thin rectangular plates. Before running a full FEA simulation, it allows quick parametric checks (thickness, load, material) and provides a reliable reference to verify whether the numerical simulation setup is physically accurate.
