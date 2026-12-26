@@ -86,7 +86,7 @@ Running `plate_stress_navier.m` prints the key engineering outputs to the MATLAB
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Merttahayatgelen/PlateStress-Calculator.git](https://github.com/Merttahayatgelen/PlateStress-Calculator.git)
+   git clone [https://github.com/Merttahayatgelen/PlateStress-Calculator.git]
 Open MATLAB and navigate to the project directory.
 
 Edit the input parameters at the top of plate_stress_navier.m if needed.
