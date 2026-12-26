@@ -1,4 +1,4 @@
-[gemini-code-1798281771493.md](https://github.com/user-attachments/files/36862825/gemini-code-1798281771493.md)
+
 # PlateStress-Calculator
 
 Analytical deflection and stress calculator for rectangular thin plates using **Kirchhoff–Love plate theory** and the **Navier double sine series solution**, implemented in MATLAB.
