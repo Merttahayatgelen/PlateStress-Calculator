@@ -87,3 +87,5 @@ Running `plate_stress_navier.m` prints the key engineering outputs to the MATLAB
 1. Clone the repository:
    ```bash
    git clone [https://github.com/Merttahayatgelen/PlateStress-Calculator.git](https://github.com/Merttahayatgelen/PlateStress-Calculator.git)
+[gemini-code-1798281919962.txt](https://github.com/user-attachments/files/36862889/gemini-code-1798281919962.txt)
+plate_stress_navier
